@@ -1,0 +1,121 @@
+text,category
+"Build a responsive website with five pages",Deliverables
+"Create a logo and brand guide",Deliverables
+"Develop a mobile app for customer bookings",Deliverables
+"Design a landing page with a contact form",Deliverables
+"Please deliver an ecommerce store",Deliverables
+"Build a dashboard with analytics charts",Deliverables
+"Create an API and admin portal",Deliverables
+"Design wireframes for the onboarding flow",Deliverables
+"Need a blog with an article search feature",Deliverables
+"Build a portfolio website",Deliverables
+"Create three event announcement pages",Deliverables
+"A working checkout should be included",Deliverables
+"Build a responsive pricing section",Deliverables
+"Create an accessible newsletter signup",Deliverables
+"Deliver the source files and documented CMS login",Deliverables
+"Develop a booking calendar with email reminders",Deliverables
+"Build a user authentication and profile page",Deliverables
+"Create an interactive product catalog with filters",Deliverables
+"Deliver a Figma design system and component kit",Deliverables
+"Develop a Streamlit data review dashboard",Deliverables
+"Build a custom invoice generator PDF export",Deliverables
+"Create a client onboarding intake form",Deliverables
+"Deliver a pitch deck template with 12 slides",Deliverables
+"Build an automated Slack notification bot",Deliverables
+"Create a multi-step checkout flow with cart state",Deliverables
+"Develop a REST API with Swagger documentation",Deliverables
+"Design social media launch banners for Instagram",Deliverables
+"Build a searchable knowledge base portal",Deliverables
+"Deliver a clean React storefront connected to Shopify",Deliverables
+"Create an exportable CSV report viewer",Deliverables
+"The website must support Chrome and Safari",Constraints
+"The budget for this project is 3000 dollars",Constraints
+"Please exclude maintenance from the initial quote",Constraints
+"The browser experience should support mobile devices",Constraints
+"Do not include payment gateway integration",Constraints
+"The final code must be accessible",Constraints
+"Hosting is restricted to the client account",Constraints
+"Please keep the product within the approved budget",Constraints
+"The app should use our existing brand assets",Constraints
+"Revisions cannot exceed two rounds",Constraints
+"The landing page must work on tablets",Constraints
+"The website needs SSL and a staging environment",Constraints
+"Final approval must happen before publishing",Constraints
+"We can review only during office hours",Constraints
+"Hosting and maintenance are outside this scope",Constraints
+"The quote should remain below 5000 rupees",Constraints
+"Must be GDPR compliant with no third-party trackers",Constraints
+"Hard budget cap is $4,500 USD fixed fee",Constraints
+"No external LLM APIs may be called at runtime",Constraints
+"Use Python 3.11 and PostgreSQL only",Constraints
+"All pages must load under 2 seconds on 4G",Constraints
+"Do not store client passwords in the database",Constraints
+"Target WCAG AA color contrast across all views",Constraints
+"Keep the build strictly under €2,800 total cost",Constraints
+"Must run offline inside our corporate intranet",Constraints
+"Limit dependencies to open-source MIT packages",Constraints
+"Maximum two stakeholder review cycles included",Constraints
+"Pricing must stay around Rs. 45,000 maximum",Constraints
+"Only English language support is required for MVP",Constraints
+"No native iOS app is needed in phase one",Constraints
+"Launch is due by 20 January",Timeline
+"We need the project in two weeks",Timeline
+"The first review is scheduled for next Monday",Timeline
+"Delivery is required before the end of March",Timeline
+"Please finish the MVP in 30 days",Timeline
+"The launch date is 15 June",Timeline
+"Deadline for beta release is Friday",Timeline
+"We need an ASAP estimate",Timeline
+"The project should start next month",Timeline
+"Completion is expected in six weeks",Timeline
+"The proposed launch window is next spring",Timeline
+"Please complete the migration within ten business days",Timeline
+"The handover deadline is 1 September",Timeline
+"Please ship the beta by December 14",Timeline
+"Design must be complete one month after kickoff",Timeline
+"Kickoff call happens this Wednesday at 10 AM",Timeline
+"Wireframes are needed by 5 February 2027",Timeline
+"QA testing window runs from 10 May to 18 May",Timeline
+"Go-live target is Q3 before the conference",Timeline
+"Submit the first working prototype by Friday evening",Timeline
+"Final handover must happen within 14 calendar days",Timeline
+"We expect a draft demo sometime next week",Timeline
+"Deploy to staging before 28 February",Timeline
+"Finish copy integration 3 days after asset handoff",Timeline
+"Project kickoff is scheduled for 1 March 2027",Timeline
+"Milestone one ends on April 15",Timeline
+"We hope to go live real soon after testing",Timeline
+"Schedule user acceptance testing for week four",Timeline
+"Release version one before the holiday rush",Timeline
+"Turnaround should be within five business days",Timeline
+"The client will provide all copy",Responsibility
+"We will supply the photos and logo",Responsibility
+"Please provide the hosting plan",Responsibility
+"Our team owns content approval",Responsibility
+"You will manage the domain setup",Responsibility
+"The client is responsible for legal text",Responsibility
+"We need your team to maintain the site",Responsibility
+"Copy and assets will come from marketing",Responsibility
+"Please review the third-party licenses",Responsibility
+"I will supply the product catalogue",Responsibility
+"All text and trademarks come from our marketing team",Responsibility
+"The client will register and renew the domain",Responsibility
+"Please configure analytics under our account",Responsibility
+"My team will write every blog article",Responsibility
+"Your developer handles cloud deployment and DNS",Responsibility
+"Our founder will sign off on final wireframes",Responsibility
+"We will share Stripe API keys before staging",Responsibility
+"You own automated testing and bug fixes post-launch",Responsibility
+"Our designer provides the final SVG illustrations",Responsibility
+"The client manages app store developer credentials",Responsibility
+"Your team will train our staff during handover",Responsibility
+"Legal sign-off is owned by our compliance lead",Responsibility
+"I will send brand fonts and color palette tomorrow",Responsibility
+"You are responsible for setting up CI pipelines",Responsibility
+"Our support team handles customer onboarding emails",Responsibility
+"Please document deployment steps for our engineers",Responsibility
+"The client owns the GitHub repository and billing",Responsibility
+"We will arrange beta testers for acceptance testing",Responsibility
+"Your agency handles SEO metadata and redirects",Responsibility
+"Marketing will approve every landing page headline",Responsibility

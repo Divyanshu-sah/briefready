@@ -1,0 +1,11 @@
+streamlit==1.48.1
+spacy==3.8.21
+scikit-learn==1.4.0
+pandas==2.2.0
+numpy==1.26.4
+plotly==6.3.0
+matplotlib==3.10.8
+rapidfuzz==3.13.0
+pydantic==2.13.5
+pillow==11.1.0
+reportlab==5.2.0
