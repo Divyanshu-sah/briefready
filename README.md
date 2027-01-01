@@ -40,7 +40,7 @@ Latest verified test run: **12/12 tests passing** (`2.52s`, `OK`).
 
 ## Submission Links
 
-- Working project: `https://briefready-w3ohvrrpjqqqrwmpgenqrp.streamlit.app`
+Working project: Open BriefReady App
 - Source repository: `https://github.com/CodeCrafter3-0-2/Smartpaths_CC3H-143`
 - Updated PDF: `BriefReady_Round_2_Submission.pdf`
 
