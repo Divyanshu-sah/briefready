@@ -40,7 +40,7 @@ Latest verified test run: **12/12 tests passing** (`2.52s`, `OK`).
 
 ## Submission Links
 
-- Working local project: `http://127.0.0.1:8501`
+- Working project: `https://briefready-w3ohvrrpjqqqrwmpgenqrp.streamlit.app`
 - Source repository: `https://github.com/CodeCrafter3-0-2/Smartpaths_CC3H-143`
 - Updated PDF: `BriefReady_Round_2_Submission.pdf`
 
