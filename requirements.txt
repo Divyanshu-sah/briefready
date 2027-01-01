@@ -9,3 +9,4 @@ rapidfuzz==3.13.0
 pydantic==2.13.5
 pillow>=7.1.0,<12
 reportlab
+pyarrow<20
